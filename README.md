@@ -4,7 +4,7 @@ Reference implementation and reproducible evaluation artifact for the paper:
 
 > **DSQL: Mitigating Non-Value SQL Injection via Grammar-Driven Structural Isolation and Schema-Aware Verification**  
 > Lingyun Xu (`13980605807@163.com`, ORCID: [0009-0007-5820-710X](https://orcid.org/0009-0007-5820-710X))  
-> *Chengdu Aeronautic Polytechnic University, Chengdu 610199, Sichuan, China*
+> *Chengdu Aeronautic Polytechnic University, Chengdu 610100, Sichuan, China*
 
 ## Overview
 
