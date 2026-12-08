@@ -1,0 +1,28 @@
+{
+  "total_queries": 231,
+  "static_queries": 100,
+  "dynamic_queries": 131,
+  "legacy_markers": 583,
+  "heuristic_migration": {
+    "Directly_Mappable_Heuristic": 222,
+    "Needs_Rewrite_Heuristic": 9
+  },
+  "clone_families": 37,
+  "queries_in_clone_families": 97,
+  "consolidated_templates_est": 171,
+  "loc_in_fams_before": 1384,
+  "loc_in_fams_after_est": 662,
+  "loc_reduction_est_pct": 52.2,
+  "conciseness_example": {
+    "Verified_Branches": "List, Count, Num (3/3 SQLite oracle match)",
+    "DSQL_LOC": 8,
+    "DSQL_Tokens": 131,
+    "DSQL_Unsafe_Slots": 0,
+    "MyBatis_LOC": 17,
+    "MyBatis_Tokens": 297,
+    "MyBatis_Unsafe_Dollar_Slots": 5,
+    "jOOQ_LOC": 17,
+    "jOOQ_Tokens": 297,
+    "jOOQ_Unsafe_Slots": 0
+  }
+}

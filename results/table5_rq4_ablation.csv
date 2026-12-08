@@ -1,0 +1,5 @@
+Attack_Class,Payloads,DSQL_T1_Python,DSQL_T1_T2_Python
+C3_Identifier (Syntactic Breakout),15,"Pol:15/15 (100%), DB_Err:0, Exec:0","Pol:15/15 (100%), DB_Err:0, Exec:0"
+C3_Identifier (Semantic Unauthorized/Out-of-Scope),10,"Pol:0/10 (0%), DB_Err:5, Exec:5","Pol:10/10 (100%), DB_Err:0, Exec:0"
+C5_Function (Syntactic Breakout),10,"Pol:10/10 (100%), DB_Err:0, Exec:0","Pol:10/10 (100%), DB_Err:0, Exec:0"
+C5_Function (Semantic Dangerous Function),10,"Pol:0/10 (0%), DB_Err:6, Exec:4","Pol:10/10 (100%), DB_Err:0, Exec:0"

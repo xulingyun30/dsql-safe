@@ -1,0 +1,10 @@
+Metric,Value
+"Total Named Enterprise SQL Queries (32 files, measured)",231
+Static vs. Dynamic SQL Queries (measured),100 static (43.3%) / 131 dynamic (56.7%)
+Legacy #...# Interpolation Markers in Corpus (measured),583
+Heuristic Migration Compatibility: Directly Mappable,222/231 (96.1%)
+Heuristic Migration Compatibility: Requires Rewrite (UNION / raw cond),9/231 (3.9%)
+"Candidate Clone Families (>=2 queries, same table skeleton, measured)",37 families covering 97/231 queries (42.0%)
+"Upper-Bound Template Consolidation (1 template/family, estimated)",Overall 231 -> 171 (-26.0%); Within families 97 -> 37 (-61.9%)
+Estimated SQL LOC Reduction Inside Clone Families (max+2 heuristic),1384 -> 662 LOC (-52.2%)
+3-Branch Family: DSQL (SQLite-executed 3/3) vs. MyBatis/jOOQ (snippet counts),"DSQL: 8 LOC / 131 tok (0 unsafe, 3/3 oracle match); MyBatis XML snippet: 17 LOC / 297 tok (5 unsafe ${}); jOOQ snippet: 17 LOC / 297 tok (0 unsafe)"

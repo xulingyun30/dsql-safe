@@ -1,0 +1,10 @@
+Complexity,Mode,Median_Mean_us,Median_P50_us,P99_Range_us,Derived_Throughput_ops_s
+"Simple (0 joins, 3 slots)",DSQL_Cold_Parse+T1+T2,202.58,201.10,241.60-263.00,4936
+"Simple (0 joins, 3 slots)",DSQL_Cached_AST+T1,110.63,109.50,133.60-137.10,9039
+"Simple (0 joins, 3 slots)",DSQL_Cached_AST+T1+T2,116.63,113.40,143.20-305.80,8574
+"Medium (1 join, 6 slots)",DSQL_Cold_Parse+T1+T2,511.31,488.40,573.50-1356.00,1956
+"Medium (1 join, 6 slots)",DSQL_Cached_AST+T1,277.65,260.20,311.80-938.20,3602
+"Medium (1 join, 6 slots)",DSQL_Cached_AST+T1+T2,285.65,266.10,449.20-961.20,3501
+"Complex (3 joins, 15 slots)",DSQL_Cold_Parse+T1+T2,903.56,887.90,1001.40-2550.50,1107
+"Complex (3 joins, 15 slots)",DSQL_Cached_AST+T1,468.47,461.00,530.20-1469.20,2135
+"Complex (3 joins, 15 slots)",DSQL_Cached_AST+T1+T2,496.07,497.90,567.10-1178.00,2016
